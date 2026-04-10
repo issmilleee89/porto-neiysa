@@ -1,0 +1,86 @@
+backend:
+  name: git-gateway
+  branch: main
+  commit_messages:
+    create: "Create {{collection}} '{{slug}}'"
+    update: "Update {{collection}} '{{slug}}'"
+    delete: "Delete {{collection}} '{{slug}}'"
+    uploadMedia: "Upload '{{path}}'"
+
+site_url: ""
+display_url: ""
+logo_url: ""
+
+media_folder: "assets"
+public_folder: "/assets"
+
+local_backend: false
+
+collections:
+  # Site Settings
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - name: "general"
+        label: "General Settings"
+        file: "data/settings.yml"
+        fields:
+          - { label: "Site Title", name: "site_title", widget: "string" }
+          - { label: "Footer Text", name: "footer_text", widget: "string" }
+          - { label: "Profile Photo", name: "profile_photo", widget: "image" }
+
+  # Home Page
+  - name: "home"
+    label: "Home Page"
+    files:
+      - name: "hero"
+        label: "Hero Section"
+        file: "data/hero.yml"
+        fields:
+          - { label: "Subtitle", name: "subtitle", widget: "string" }
+          - { label: "Heading", name: "heading", widget: "text" }
+          - { label: "Description", name: "description", widget: "text" }
+          - { label: "Primary Button Text", name: "btn_primary_text", widget: "string" }
+          - { label: "Primary Button Link", name: "btn_primary_link", widget: "string" }
+          - { label: "Secondary Button Text", name: "btn_secondary_text", widget: "string" }
+          - { label: "Secondary Button Link", name: "btn_secondary_link", widget: "string" }
+
+      - name: "about"
+        label: "About Section"
+        file: "data/about.yml"
+        fields:
+          - { label: "Section Title", name: "section_title", widget: "string" }
+          - { label: "Section Subtitle", name: "section_subtitle", widget: "string" }
+          - { label: "Paragraph 1", name: "paragraph1", widget: "markdown" }
+          - { label: "Paragraph 2", name: "paragraph2", widget: "markdown" }
+          - { label: "Paragraph 3", name: "paragraph3", widget: "markdown" }
+          - { label: "Career Goal Title", name: "career_goal_title", widget: "string" }
+          - { label: "Career Goal Text", name: "career_goal_text", widget: "text" }
+          - { label: "Contact Title", name: "contact_title", widget: "string" }
+          - { label: "Email", name: "email", widget: "string" }
+          - { label: "LinkedIn URL", name: "linkedin_url", widget: "string" }
+          - { label: "LinkedIn Label", name: "linkedin_label", widget: "string" }
+
+  # Portfolio Items
+  - name: "portfolio"
+    label: "Portfolio"
+    folder: "data/portfolio"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Tag", name: "tag", widget: "string" }
+      - { label: "Order", name: "order", widget: "number", default: 0 }
+
+  # Press Release
+  - name: "press"
+    label: "Press Release Page"
+    files:
+      - name: "press_release"
+        label: "Press Release"
+        file: "data/press.yml"
+        fields:
+          - { label: "Page Title", name: "page_title", widget: "string" }
+          - { label: "Page Subtitle", name: "page_subtitle", widget: "string" }
+          - { label: "PDF File", name: "pdf_file", widget: "file" }

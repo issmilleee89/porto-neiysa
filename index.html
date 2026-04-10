@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-field="settings.site_title">Neisya Nafia — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Neisya<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="press.html">Press Release</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <p class="subtitle animate-in" data-field="hero.subtitle">Communication Science Student</p>
+        <h1 class="animate-in delay-1" data-field="hero.heading">Neisya Nafia<br>Hayati Winasis</h1>
+        <p class="animate-in delay-2" data-field="hero.description">Passionate about strategic communication, crisis
+          management, and high-impact advertising strategies at Universitas Airlangga.</p>
+        <div class="hero-buttons animate-in delay-3">
+          <a href="#portfolio" class="btn btn-primary" data-field-link-text="hero.btn_primary_text">View Portfolio</a>
+          <a href="#about" class="btn btn-outline" data-field-text="hero.btn_secondary_text">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-image animate-in delay-2">
+        <div class="profile-frame">
+          <img src="IMG_9773.JPG.jpeg" alt="Neisya Nafia Hayati Winasis" data-field-img="settings.profile_photo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 data-field="about.section_title">About Me</h2>
+        <p data-field="about.section_subtitle">Getting to know my background, interests, and professional aspirations
+        </p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-field-md="about.paragraph1">I am <strong>Neisya Nafia Hayati Winasis</strong>, a Communication Science
+            student at Universitas Airlangga. My academic journey is bolstered by my active involvement in the Public
+            Relations (PURE) Club HIMAKOM and hands-on experience in event management.</p>
+          <p data-field-md="about.paragraph2">These roles have shaped my foundational understanding of organizational
+            dynamics and public engagement. I hold a strong interest in <strong>Public Relations and Advertising
+              Media</strong>, with a particular focus on the field of <strong>Crisis Management</strong>.</p>
+          <p data-field-md="about.paragraph3">I am passionate about exploring how tactical communication strategies can
+            uphold organizational integrity within dynamic environments.</p>
+        </div>
+        <div class="about-card">
+          <h3 data-field="about.career_goal_title">Career Goal</h3>
+          <p data-field="about.career_goal_text">To establish a career as a strategic communication professional capable
+            of bridging brand objectives with public interests through effective crisis mitigation and high-impact
+            advertising strategies.</p>
+          <h3 data-field="about.contact_title">Professional Contact</h3>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:neineinafiaa@gmail.com" data-field-link-email="about.email"
+                data-field-text="about.email">neineinafiaa@gmail.com</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/neisya-nafia-hayati-winasis-3a9a40322"
+                target="_blank" rel="noopener" data-field-link="about.linkedin_url"
+                data-field-text="about.linkedin_label">Connect with me</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="section" id="portfolio">
+    <div class="section-container">
+      <div class="section-header">
+        <h2>Portfolio</h2>
+        <p>A collection of my academic and professional work</p>
+        <div class="section-divider"></div>
+      </div>
+      <div class="portfolio-grid" id="portfolio-grid">
+        <div class="loading-message">Loading portfolio...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 <span class="highlight" data-field="settings.footer_text">Neisya Nafia Hayati Winasis</span>. All
+        rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- YAML Parser -->
+  <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+  <!-- Custom CMS Data Loader -->
+  <script src="cms-loader.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

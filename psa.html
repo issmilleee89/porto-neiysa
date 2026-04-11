@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-field="psa.page_title">PSA Unair HC — Neisya Nafia</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Neisya<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#portfolio">Portfolio</a></li>
+        <li><a href="feature-news.html">Feature News</a></li>
+        <li><a href="press.html">Press Release</a></li>
+        <li><a href="psa.html" class="active">PSA Unair HC</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="psa-hero">
+    <div class="psa-hero-content">
+      <span class="psa-badge" data-field="psa.badge">Public Service Announcement</span>
+      <h1 data-field="psa.page_title">PSA Unair HC</h1>
+      <p data-field="psa.page_subtitle">Strategic campus campaign focusing on inclusive communication and mental health awareness</p>
+    </div>
+  </section>
+
+  <!-- Carousel Section -->
+  <section class="section">
+    <div class="carousel-container">
+      
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="carouselTrack">
+          <div class="carousel-slide active" data-slide="1">
+            <img src="images/PSA/page_1.jpg" alt="PSA Unair HC - Page 1" data-field-img="psa.slide_1">
+          </div>
+          <div class="carousel-slide" data-slide="2">
+            <img src="images/PSA/page_2.jpg" alt="PSA Unair HC - Page 2" data-field-img="psa.slide_2">
+          </div>
+          <div class="carousel-slide" data-slide="3">
+            <img src="images/PSA/page_3.jpg" alt="PSA Unair HC - Page 3" data-field-img="psa.slide_3">
+          </div>
+          <div class="carousel-slide" data-slide="4">
+            <img src="images/PSA/page_4.jpg" alt="PSA Unair HC - Page 4" data-field-img="psa.slide_4">
+          </div>
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <button class="carousel-btn carousel-btn-prev" id="carouselPrev" aria-label="Previous slide">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+      <button class="carousel-btn carousel-btn-next" id="carouselNext" aria-label="Next slide">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+
+      <!-- Carousel Indicators -->
+      <div class="carousel-indicators" id="carouselIndicators">
+        <button class="carousel-indicator active" data-index="0" aria-label="Go to slide 1"></button>
+        <button class="carousel-indicator" data-index="1" aria-label="Go to slide 2"></button>
+        <button class="carousel-indicator" data-index="2" aria-label="Go to slide 3"></button>
+        <button class="carousel-indicator" data-index="3" aria-label="Go to slide 4"></button>
+      </div>
+
+      <!-- Slide Counter -->
+      <div class="carousel-counter">
+        <span id="currentSlide">1</span> / <span id="totalSlides">4</span>
+      </div>
+
+    </div>
+
+    <!-- Description -->
+    <div class="psa-description">
+      <p data-field-md="psa.description">This Public Service Announcement was developed as part of a strategic campus campaign focusing on inclusive communication for vulnerable and minority groups. Designed primarily for university students and academic staff navigating high-stress environments, the primary communication objective is to raise awareness about the available mental health services and foster a supportive, stigma-free campus culture.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p>&copy; 2026 <span class="highlight" data-field="settings.footer_text">Neisya Nafia Hayati Winasis</span>. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- YAML Parser -->
+  <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+  <!-- Custom CMS Data Loader -->
+  <script src="cms-loader.js"></script>
+  <script src="script.js"></script>
+  <script src="carousel.js"></script>
+</body>
+
+</html>

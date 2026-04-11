@@ -355,6 +355,21 @@ img {
   gap: 2rem;
 }
 
+.portfolio-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.portfolio-card-link:hover .portfolio-card {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.portfolio-card-link:hover .portfolio-card::before {
+  transform: scaleX(1);
+}
+
 .portfolio-card {
   background: var(--color-surface);
   border-radius: 16px;
@@ -363,6 +378,7 @@ img {
   transition: all var(--transition);
   position: relative;
   overflow: hidden;
+  height: 100%;
 }
 
 .portfolio-card::before {
@@ -375,15 +391,6 @@ img {
   background: var(--color-hover);
   transform: scaleX(0);
   transition: transform var(--transition);
-}
-
-.portfolio-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
-}
-
-.portfolio-card:hover::before {
-  transform: scaleX(1);
 }
 
 .card-number {

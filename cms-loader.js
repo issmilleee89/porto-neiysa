@@ -148,13 +148,16 @@
 
     grid.innerHTML = items.map((item, index) => {
       const num = String(index + 1).padStart(2, '0');
+      const link = item.link || '#';
       return `
-        <div class="portfolio-card">
-          <span class="card-number">${num}</span>
-          <h3>${item.title || 'Untitled'}</h3>
-          <p>${item.description || ''}</p>
-          <span class="card-tag">${item.tag || ''}</span>
-        </div>
+        <a href="${link}" class="portfolio-card-link">
+          <div class="portfolio-card">
+            <span class="card-number">${num}</span>
+            <h3>${item.title || 'Untitled'}</h3>
+            <p>${item.description || ''}</p>
+            <span class="card-tag">${item.tag || ''}</span>
+          </div>
+        </a>
       `;
     }).join('');
 
